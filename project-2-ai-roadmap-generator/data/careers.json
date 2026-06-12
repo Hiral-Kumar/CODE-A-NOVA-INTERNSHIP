@@ -1,0 +1,576 @@
+{
+  "careers": [
+    {
+      "id": "ml_engineer",
+      "title": "Machine Learning Engineer",
+      "emoji": "🤖",
+      "description": "Design, build, and deploy ML models at scale for real-world applications.",
+      "tags": ["AI", "Python", "Mathematics"],
+      "demand": "Very High",
+      "salary_range": "₹8–40 LPA",
+      "all_skills": ["python", "numpy", "pandas", "matplotlib", "statistics", "linear algebra", "calculus", "scikit-learn", "tensorflow", "pytorch", "feature engineering", "model evaluation", "mlops", "docker", "git", "sql", "neural networks", "cnn", "transformers", "model deployment", "api development"],
+      "phases": [
+        {
+          "name": "Foundation",
+          "level": 1,
+          "duration_weeks": 8,
+          "skills": ["python", "numpy", "pandas", "statistics", "linear algebra", "git"],
+          "resources": [
+            {"title": "Python for Everybody", "type": "Course", "platform": "Coursera", "url": "https://www.coursera.org/specializations/python"},
+            {"title": "Mathematics for Machine Learning", "type": "Book", "platform": "mml-book.github.io", "url": "https://mml-book.github.io/"},
+            {"title": "NumPy Quickstart", "type": "Docs", "platform": "NumPy.org", "url": "https://numpy.org/doc/stable/user/quickstart.html"}
+          ],
+          "projects": ["Data analysis on a Kaggle CSV dataset", "Statistics calculator in Python"],
+          "milestone": "Comfortable with Python, NumPy, Pandas, and core math"
+        },
+        {
+          "name": "Intermediate ML",
+          "level": 2,
+          "duration_weeks": 10,
+          "skills": ["scikit-learn", "matplotlib", "feature engineering", "model evaluation", "sql"],
+          "resources": [
+            {"title": "Hands-On Machine Learning (Géron)", "type": "Book", "platform": "O'Reilly", "url": "https://www.oreilly.com/library/view/hands-on-machine-learning/9781492032632/"},
+            {"title": "Kaggle Learn — Intro to ML", "type": "Course", "platform": "Kaggle", "url": "https://www.kaggle.com/learn/intro-to-machine-learning"},
+            {"title": "Scikit-learn User Guide", "type": "Docs", "platform": "Scikit-learn.org", "url": "https://scikit-learn.org/stable/user_guide.html"}
+          ],
+          "projects": ["Titanic survival prediction", "House price regression", "Customer churn classifier"],
+          "milestone": "Build, evaluate, and tune classical ML models"
+        },
+        {
+          "name": "Deep Learning",
+          "level": 3,
+          "duration_weeks": 10,
+          "skills": ["tensorflow", "pytorch", "neural networks", "cnn", "transformers"],
+          "resources": [
+            {"title": "Deep Learning Specialization", "type": "Course", "platform": "Coursera (deeplearning.ai)", "url": "https://www.coursera.org/specializations/deep-learning"},
+            {"title": "Practical Deep Learning for Coders", "type": "Course", "platform": "Fast.ai", "url": "https://course.fast.ai"},
+            {"title": "PyTorch Tutorials", "type": "Docs", "platform": "PyTorch.org", "url": "https://pytorch.org/tutorials/"}
+          ],
+          "projects": ["Image classifier with CNN", "Sentiment analysis with LSTM", "Fine-tune BERT model"],
+          "milestone": "Train and tune deep learning models end-to-end"
+        },
+        {
+          "name": "Production & MLOps",
+          "level": 4,
+          "duration_weeks": 8,
+          "skills": ["mlops", "docker", "model deployment", "api development"],
+          "resources": [
+            {"title": "MLOps Specialization", "type": "Course", "platform": "Coursera (deeplearning.ai)", "url": "https://www.coursera.org/specializations/machine-learning-engineering-for-production-mlops"},
+            {"title": "FastAPI Documentation", "type": "Docs", "platform": "FastAPI.tiangolo.com", "url": "https://fastapi.tiangolo.com"},
+            {"title": "Docker Getting Started", "type": "Docs", "platform": "Docker.com", "url": "https://docs.docker.com/get-started/"}
+          ],
+          "projects": ["Deploy ML model as REST API with FastAPI", "Containerize ML pipeline with Docker"],
+          "milestone": "Deploy ML models to production with APIs and containers"
+        }
+      ]
+    },
+    {
+      "id": "data_scientist",
+      "title": "Data Scientist",
+      "emoji": "📊",
+      "description": "Extract insights from complex datasets and build predictive models for business decisions.",
+      "tags": ["Data", "Statistics", "Python", "ML"],
+      "demand": "High",
+      "salary_range": "₹6–30 LPA",
+      "all_skills": ["python", "statistics", "probability", "pandas", "numpy", "matplotlib", "seaborn", "sql", "scikit-learn", "data visualization", "hypothesis testing", "feature engineering", "regression", "classification", "clustering", "storytelling", "tableau", "power bi"],
+      "phases": [
+        {
+          "name": "Foundation",
+          "level": 1,
+          "duration_weeks": 6,
+          "skills": ["python", "statistics", "probability", "sql", "pandas"],
+          "resources": [
+            {"title": "Statistics and Probability", "type": "Course", "platform": "Khan Academy", "url": "https://www.khanacademy.org/math/statistics-probability"},
+            {"title": "SQL for Data Science", "type": "Course", "platform": "Coursera (UC Davis)", "url": "https://www.coursera.org/learn/sql-for-data-science"},
+            {"title": "Pandas Documentation", "type": "Docs", "platform": "Pandas.pydata.org", "url": "https://pandas.pydata.org/docs/"}
+          ],
+          "projects": ["SQL sales analysis", "Descriptive statistics report in Python"],
+          "milestone": "Comfortable querying and summarizing data"
+        },
+        {
+          "name": "Analysis & Visualization",
+          "level": 2,
+          "duration_weeks": 8,
+          "skills": ["matplotlib", "seaborn", "data visualization", "hypothesis testing", "storytelling"],
+          "resources": [
+            {"title": "Data Visualization with Python", "type": "Course", "platform": "Coursera (IBM)", "url": "https://www.coursera.org/learn/python-for-data-visualization"},
+            {"title": "Storytelling with Data", "type": "Book", "platform": "Wiley (Nussbaumer Knaflic)", "url": "https://www.storytellingwithdata.com/book"},
+            {"title": "Seaborn Tutorial", "type": "Docs", "platform": "Seaborn.pydata.org", "url": "https://seaborn.pydata.org/tutorial.html"}
+          ],
+          "projects": ["Full EDA report on Kaggle dataset", "Dashboard with Matplotlib + Seaborn"],
+          "milestone": "Turn raw data into clear visual stories"
+        },
+        {
+          "name": "Machine Learning",
+          "level": 3,
+          "duration_weeks": 10,
+          "skills": ["scikit-learn", "regression", "classification", "clustering", "feature engineering"],
+          "resources": [
+            {"title": "Applied Data Science with Python", "type": "Course", "platform": "Coursera (U Michigan)", "url": "https://www.coursera.org/specializations/data-science-python"},
+            {"title": "Kaggle Learn — Feature Engineering", "type": "Course", "platform": "Kaggle", "url": "https://www.kaggle.com/learn/feature-engineering"},
+            {"title": "Hands-On ML (Géron)", "type": "Book", "platform": "O'Reilly", "url": "https://www.oreilly.com/library/view/hands-on-machine-learning/9781492032632/"}
+          ],
+          "projects": ["Customer lifetime value prediction", "Customer segmentation with K-Means"],
+          "milestone": "Build predictive models and segment data"
+        },
+        {
+          "name": "Business Intelligence",
+          "level": 4,
+          "duration_weeks": 6,
+          "skills": ["tableau", "power bi"],
+          "resources": [
+            {"title": "Tableau Public Training", "type": "Course", "platform": "Tableau.com", "url": "https://www.tableau.com/learn/training"},
+            {"title": "Power BI Guided Learning", "type": "Docs", "platform": "Microsoft Learn", "url": "https://learn.microsoft.com/en-us/power-bi/guided-learning/"}
+          ],
+          "projects": ["Interactive sales dashboard in Tableau", "Executive-level business report in Power BI"],
+          "milestone": "Present insights to non-technical stakeholders"
+        }
+      ]
+    },
+    {
+      "id": "fullstack_dev",
+      "title": "Full Stack Web Developer",
+      "emoji": "🌐",
+      "description": "Build complete web applications handling both frontend UI and backend server logic.",
+      "tags": ["Web", "JavaScript", "React", "Node.js"],
+      "demand": "Very High",
+      "salary_range": "₹5–25 LPA",
+      "all_skills": ["html", "css", "javascript", "react", "typescript", "git", "nodejs", "express", "rest api", "mongodb", "postgresql", "sql", "authentication", "jwt", "docker", "deployment", "ci cd", "responsive design"],
+      "phases": [
+        {
+          "name": "Frontend Basics",
+          "level": 1,
+          "duration_weeks": 8,
+          "skills": ["html", "css", "javascript", "git", "responsive design"],
+          "resources": [
+            {"title": "The Odin Project", "type": "Course", "platform": "TheOdinProject.com", "url": "https://www.theodinproject.com"},
+            {"title": "JavaScript.info", "type": "Docs", "platform": "JavaScript.info", "url": "https://javascript.info"},
+            {"title": "CSS-Tricks", "type": "Platform", "platform": "CSS-Tricks.com", "url": "https://css-tricks.com"}
+          ],
+          "projects": ["Portfolio website", "Responsive landing page", "To-do list app"],
+          "milestone": "Build responsive, interactive web pages"
+        },
+        {
+          "name": "Frontend Framework",
+          "level": 2,
+          "duration_weeks": 8,
+          "skills": ["react", "typescript"],
+          "resources": [
+            {"title": "React Official Docs", "type": "Docs", "platform": "React.dev", "url": "https://react.dev"},
+            {"title": "TypeScript Handbook", "type": "Docs", "platform": "TypeScript.org", "url": "https://www.typescriptlang.org/docs/handbook/"},
+            {"title": "Full Stack Open", "type": "Course", "platform": "FullStackOpen.fi", "url": "https://fullstackopen.com/en/"}
+          ],
+          "projects": ["React weather app with API", "Multi-page SPA with React Router"],
+          "milestone": "Build modern SPAs with React and TypeScript"
+        },
+        {
+          "name": "Backend Development",
+          "level": 3,
+          "duration_weeks": 8,
+          "skills": ["nodejs", "express", "rest api", "mongodb", "postgresql", "authentication", "jwt"],
+          "resources": [
+            {"title": "Node.js Documentation", "type": "Docs", "platform": "Node.js.org", "url": "https://nodejs.org/en/docs/"},
+            {"title": "MongoDB University", "type": "Course", "platform": "MongoDB.com", "url": "https://university.mongodb.com"},
+            {"title": "Express.js Guide", "type": "Docs", "platform": "ExpressJS.com", "url": "https://expressjs.com/en/guide/"}
+          ],
+          "projects": ["RESTful blog API", "User auth system with JWT"],
+          "milestone": "Build secure backend APIs with databases"
+        },
+        {
+          "name": "DevOps & Deployment",
+          "level": 4,
+          "duration_weeks": 6,
+          "skills": ["docker", "deployment", "ci cd"],
+          "resources": [
+            {"title": "Docker Getting Started", "type": "Docs", "platform": "Docker.com", "url": "https://docs.docker.com/get-started/"},
+            {"title": "GitHub Actions Docs", "type": "Docs", "platform": "GitHub.com", "url": "https://docs.github.com/en/actions"},
+            {"title": "Vercel Deployment Guide", "type": "Docs", "platform": "Vercel.com", "url": "https://vercel.com/docs"}
+          ],
+          "projects": ["Full stack app on Vercel + Railway", "CI/CD pipeline with GitHub Actions"],
+          "milestone": "Deploy full stack apps to production"
+        }
+      ]
+    },
+    {
+      "id": "frontend_dev",
+      "title": "Frontend Developer",
+      "emoji": "🎨",
+      "description": "Build visually stunning, performant user interfaces for web applications.",
+      "tags": ["Web", "UI", "JavaScript", "Design"],
+      "demand": "High",
+      "salary_range": "₹4–20 LPA",
+      "all_skills": ["html", "css", "javascript", "react", "typescript", "responsive design", "sass", "tailwind", "git", "figma", "accessibility", "performance optimization", "animation", "webpack", "vite"],
+      "phases": [
+        {
+          "name": "HTML, CSS & JS",
+          "level": 1,
+          "duration_weeks": 8,
+          "skills": ["html", "css", "javascript", "responsive design", "git"],
+          "resources": [
+            {"title": "freeCodeCamp Responsive Web Design", "type": "Course", "platform": "freeCodeCamp.org", "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/"},
+            {"title": "JavaScript.info", "type": "Docs", "platform": "JavaScript.info", "url": "https://javascript.info"},
+            {"title": "MDN Web Docs", "type": "Docs", "platform": "MDN", "url": "https://developer.mozilla.org/en-US/docs/Web"}
+          ],
+          "projects": ["Personal portfolio", "CSS animation showcase", "Interactive quiz app"],
+          "milestone": "Build fully responsive, interactive static websites"
+        },
+        {
+          "name": "Styling & UI Tools",
+          "level": 2,
+          "duration_weeks": 6,
+          "skills": ["sass", "tailwind", "figma"],
+          "resources": [
+            {"title": "Tailwind CSS Docs", "type": "Docs", "platform": "TailwindCSS.com", "url": "https://tailwindcss.com/docs"},
+            {"title": "Sass Basics", "type": "Docs", "platform": "Sass-lang.com", "url": "https://sass-lang.com/guide"},
+            {"title": "Figma Learn Design", "type": "Docs", "platform": "Figma.com", "url": "https://www.figma.com/resources/learn-design/"}
+          ],
+          "projects": ["UI component library in Tailwind", "Figma → HTML pixel-perfect conversion"],
+          "milestone": "Design and implement polished UIs from mockups"
+        },
+        {
+          "name": "React & TypeScript",
+          "level": 3,
+          "duration_weeks": 10,
+          "skills": ["react", "typescript", "animation"],
+          "resources": [
+            {"title": "React Official Docs", "type": "Docs", "platform": "React.dev", "url": "https://react.dev"},
+            {"title": "TypeScript Handbook", "type": "Docs", "platform": "TypeScript.org", "url": "https://www.typescriptlang.org/docs/handbook/"},
+            {"title": "Framer Motion Docs", "type": "Docs", "platform": "Framer.com", "url": "https://www.framer.com/motion/"}
+          ],
+          "projects": ["Animated React dashboard", "Type-safe e-commerce frontend"],
+          "milestone": "Build production-ready React apps"
+        },
+        {
+          "name": "Performance & Build Tools",
+          "level": 4,
+          "duration_weeks": 6,
+          "skills": ["webpack", "vite", "performance optimization", "accessibility"],
+          "resources": [
+            {"title": "Vite Documentation", "type": "Docs", "platform": "Vite.dev", "url": "https://vitejs.dev/guide/"},
+            {"title": "Web.dev Performance", "type": "Docs", "platform": "web.dev (Google)", "url": "https://web.dev/performance/"},
+            {"title": "WebAIM Accessibility", "type": "Docs", "platform": "WebAIM.org", "url": "https://webaim.org/intro/"}
+          ],
+          "projects": ["Audit and optimize a slow React app", "WCAG-compliant accessible website"],
+          "milestone": "Ship fast, accessible, production-grade frontends"
+        }
+      ]
+    },
+    {
+      "id": "devops_engineer",
+      "title": "DevOps / Cloud Engineer",
+      "emoji": "☁️",
+      "description": "Automate infrastructure, streamline deployments, and manage cloud resources at scale.",
+      "tags": ["Cloud", "Linux", "Automation", "AWS"],
+      "demand": "Very High",
+      "salary_range": "₹8–35 LPA",
+      "all_skills": ["linux", "bash", "git", "docker", "kubernetes", "aws", "terraform", "ci cd", "github actions", "monitoring", "prometheus", "grafana", "networking", "nginx", "ansible", "python"],
+      "phases": [
+        {
+          "name": "Linux & Bash",
+          "level": 1,
+          "duration_weeks": 6,
+          "skills": ["linux", "bash", "git", "networking"],
+          "resources": [
+            {"title": "The Linux Command Line", "type": "Book", "platform": "TLCL.net", "url": "https://www.linuxcommand.org/tlcl.php"},
+            {"title": "Bash Scripting Tutorial", "type": "Docs", "platform": "Bash.cyberciti.biz", "url": "https://bash.cyberciti.biz/guide/Main_Page"},
+            {"title": "TryHackMe — Linux Fundamentals", "type": "Platform", "platform": "TryHackMe.com", "url": "https://tryhackme.com/module/linux-fundamentals"}
+          ],
+          "projects": ["Server provisioning bash script", "Automated backup and cron scheduler"],
+          "milestone": "Comfortable managing Linux servers and shell automation"
+        },
+        {
+          "name": "Containers & CI/CD",
+          "level": 2,
+          "duration_weeks": 8,
+          "skills": ["docker", "ci cd", "github actions"],
+          "resources": [
+            {"title": "Docker Getting Started", "type": "Docs", "platform": "Docker.com", "url": "https://docs.docker.com/get-started/"},
+            {"title": "GitHub Actions Documentation", "type": "Docs", "platform": "GitHub.com", "url": "https://docs.github.com/en/actions"},
+            {"title": "Play with Docker Labs", "type": "Platform", "platform": "labs.play-with-docker.com", "url": "https://labs.play-with-docker.com"}
+          ],
+          "projects": ["Dockerize a Python app", "CI/CD pipeline for a GitHub repo"],
+          "milestone": "Containerize apps and automate deployment pipelines"
+        },
+        {
+          "name": "Cloud Platforms",
+          "level": 3,
+          "duration_weeks": 10,
+          "skills": ["aws", "terraform", "ansible"],
+          "resources": [
+            {"title": "AWS Cloud Practitioner Essentials", "type": "Course", "platform": "AWS Skill Builder", "url": "https://explore.skillbuilder.aws/learn/course/external/view/elearning/134/aws-cloud-practitioner-essentials"},
+            {"title": "Terraform Getting Started", "type": "Docs", "platform": "HashiCorp.com", "url": "https://developer.hashicorp.com/terraform/tutorials/aws-get-started"},
+            {"title": "Ansible Documentation", "type": "Docs", "platform": "Ansible.com", "url": "https://docs.ansible.com/ansible/latest/getting_started/"}
+          ],
+          "projects": ["Deploy app on AWS EC2 + S3", "Infrastructure as Code with Terraform"],
+          "milestone": "Provision and manage cloud infrastructure programmatically"
+        },
+        {
+          "name": "Kubernetes & Monitoring",
+          "level": 4,
+          "duration_weeks": 8,
+          "skills": ["kubernetes", "monitoring", "prometheus", "grafana", "nginx"],
+          "resources": [
+            {"title": "Kubernetes Official Docs", "type": "Docs", "platform": "Kubernetes.io", "url": "https://kubernetes.io/docs/home/"},
+            {"title": "Prometheus Getting Started", "type": "Docs", "platform": "Prometheus.io", "url": "https://prometheus.io/docs/tutorials/getting_started/"},
+            {"title": "Grafana Tutorials", "type": "Docs", "platform": "Grafana.com", "url": "https://grafana.com/tutorials/"}
+          ],
+          "projects": ["Deploy microservices on Kubernetes", "Full monitoring stack: Prometheus + Grafana"],
+          "milestone": "Orchestrate containers and monitor production systems"
+        }
+      ]
+    },
+    {
+      "id": "android_dev",
+      "title": "Android Developer",
+      "emoji": "📱",
+      "description": "Build native Android apps for millions of users on the Google Play Store.",
+      "tags": ["Android", "Kotlin", "Mobile", "Java"],
+      "demand": "High",
+      "salary_range": "₹5–22 LPA",
+      "all_skills": ["java", "kotlin", "android studio", "xml", "jetpack compose", "retrofit", "room", "mvvm", "firebase", "git", "rest api", "coroutines", "dependency injection", "testing"],
+      "phases": [
+        {
+          "name": "Java & OOP Basics",
+          "level": 1,
+          "duration_weeks": 6,
+          "skills": ["java", "git"],
+          "resources": [
+            {"title": "Java Programming Masterclass", "type": "Course", "platform": "Udemy (Tim Buchalka)", "url": "https://www.udemy.com/course/java-the-complete-java-developer-course/"},
+            {"title": "Java Documentation", "type": "Docs", "platform": "Oracle.com", "url": "https://docs.oracle.com/en/java/"},
+            {"title": "W3Schools Java", "type": "Docs", "platform": "W3Schools.com", "url": "https://www.w3schools.com/java/"}
+          ],
+          "projects": ["Console-based bank app in Java", "OOP-based library system"],
+          "milestone": "Solid understanding of Java and OOP principles"
+        },
+        {
+          "name": "Android Fundamentals",
+          "level": 2,
+          "duration_weeks": 8,
+          "skills": ["kotlin", "android studio", "xml", "firebase"],
+          "resources": [
+            {"title": "Android Basics with Kotlin", "type": "Course", "platform": "developer.android.com", "url": "https://developer.android.com/courses/android-basics-kotlin/course"},
+            {"title": "Kotlin Documentation", "type": "Docs", "platform": "Kotlinlang.org", "url": "https://kotlinlang.org/docs/home.html"},
+            {"title": "Firebase for Android", "type": "Docs", "platform": "Firebase.google.com", "url": "https://firebase.google.com/docs/android/setup"}
+          ],
+          "projects": ["First Hello World Android app", "Firebase-backed note-taking app"],
+          "milestone": "Build and run basic Android apps"
+        },
+        {
+          "name": "Architecture & Networking",
+          "level": 3,
+          "duration_weeks": 10,
+          "skills": ["jetpack compose", "retrofit", "room", "mvvm", "coroutines"],
+          "resources": [
+            {"title": "Jetpack Compose Basics Codelab", "type": "Course", "platform": "developer.android.com", "url": "https://developer.android.com/codelabs/jetpack-compose-basics"},
+            {"title": "Retrofit Documentation", "type": "Docs", "platform": "Square.github.io", "url": "https://square.github.io/retrofit/"},
+            {"title": "Android Architecture Guide", "type": "Docs", "platform": "developer.android.com", "url": "https://developer.android.com/topic/architecture"}
+          ],
+          "projects": ["News reader app with Retrofit", "Offline-first todo app with Room DB"],
+          "milestone": "Build data-driven apps with clean MVVM architecture"
+        },
+        {
+          "name": "Advanced & Publishing",
+          "level": 4,
+          "duration_weeks": 6,
+          "skills": ["dependency injection", "testing"],
+          "resources": [
+            {"title": "Hilt Dependency Injection", "type": "Docs", "platform": "developer.android.com", "url": "https://developer.android.com/training/dependency-injection/hilt-android"},
+            {"title": "Android Testing Guide", "type": "Docs", "platform": "developer.android.com", "url": "https://developer.android.com/training/testing"},
+            {"title": "Google Play Console Help", "type": "Docs", "platform": "support.google.com", "url": "https://support.google.com/googleplay/android-developer/"}
+          ],
+          "projects": ["Fully tested app with Hilt DI", "Publish an app to Google Play Store"],
+          "milestone": "Publish tested, production-ready apps to Play Store"
+        }
+      ]
+    },
+    {
+      "id": "data_analyst",
+      "title": "Data Analyst",
+      "emoji": "📈",
+      "description": "Transform raw data into actionable business insights using stats and visualization.",
+      "tags": ["Data", "Excel", "SQL", "Visualization"],
+      "demand": "High",
+      "salary_range": "₹4–18 LPA",
+      "all_skills": ["excel", "sql", "python", "pandas", "matplotlib", "seaborn", "statistics", "data cleaning", "pivot tables", "power bi", "tableau", "data storytelling", "hypothesis testing"],
+      "phases": [
+        {
+          "name": "Excel & SQL",
+          "level": 1,
+          "duration_weeks": 6,
+          "skills": ["excel", "sql", "pivot tables"],
+          "resources": [
+            {"title": "Excel Skills for Business", "type": "Course", "platform": "Coursera (Macquarie U)", "url": "https://www.coursera.org/specializations/excel"},
+            {"title": "SQLZoo Tutorial", "type": "Docs", "platform": "SQLZoo.net", "url": "https://sqlzoo.net/wiki/SQL_Tutorial"},
+            {"title": "Mode SQL Tutorial", "type": "Docs", "platform": "Mode.com", "url": "https://mode.com/sql-tutorial/"}
+          ],
+          "projects": ["Sales dashboard in Excel", "SQL report on e-commerce database"],
+          "milestone": "Query and summarize data with SQL and Excel"
+        },
+        {
+          "name": "Python for Analysis",
+          "level": 2,
+          "duration_weeks": 8,
+          "skills": ["python", "pandas", "matplotlib", "seaborn", "data cleaning"],
+          "resources": [
+            {"title": "Python for Data Analysis (McKinney)", "type": "Book", "platform": "O'Reilly", "url": "https://wesmckinney.com/book/"},
+            {"title": "Kaggle Learn — Pandas", "type": "Course", "platform": "Kaggle", "url": "https://www.kaggle.com/learn/pandas"},
+            {"title": "Seaborn Tutorial", "type": "Docs", "platform": "Seaborn.pydata.org", "url": "https://seaborn.pydata.org/tutorial.html"}
+          ],
+          "projects": ["EDA on real-world Kaggle dataset", "Data cleaning pipeline for messy CSV"],
+          "milestone": "Clean, analyze, and visualize data with Python"
+        },
+        {
+          "name": "Statistics & Insights",
+          "level": 3,
+          "duration_weeks": 6,
+          "skills": ["statistics", "hypothesis testing", "data storytelling"],
+          "resources": [
+            {"title": "Statistics with Python", "type": "Course", "platform": "Coursera (U Michigan)", "url": "https://www.coursera.org/specializations/statistics-with-python"},
+            {"title": "Storytelling with Data", "type": "Book", "platform": "Wiley", "url": "https://www.storytellingwithdata.com/book"}
+          ],
+          "projects": ["A/B test result analysis", "Business report with statistical conclusions"],
+          "milestone": "Draw statistically valid conclusions from data"
+        },
+        {
+          "name": "BI Tools & Dashboards",
+          "level": 4,
+          "duration_weeks": 6,
+          "skills": ["power bi", "tableau"],
+          "resources": [
+            {"title": "Power BI Guided Learning", "type": "Docs", "platform": "Microsoft Learn", "url": "https://learn.microsoft.com/en-us/power-bi/guided-learning/"},
+            {"title": "Tableau Public Training", "type": "Course", "platform": "Tableau.com", "url": "https://www.tableau.com/learn/training"}
+          ],
+          "projects": ["Interactive Power BI sales dashboard", "Tableau story from a real dataset"],
+          "milestone": "Build executive-level interactive dashboards"
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity_analyst",
+      "title": "Cybersecurity Analyst",
+      "emoji": "🔐",
+      "description": "Protect systems and networks from cyber threats through monitoring, analysis, and response.",
+      "tags": ["Security", "Networking", "Linux", "Ethical Hacking"],
+      "demand": "Very High",
+      "salary_range": "₹6–30 LPA",
+      "all_skills": ["networking", "linux", "python", "cryptography", "firewalls", "vulnerability assessment", "penetration testing", "wireshark", "burp suite", "incident response", "siem", "osint", "ethical hacking", "ctf"],
+      "phases": [
+        {
+          "name": "Networking & Linux",
+          "level": 1,
+          "duration_weeks": 8,
+          "skills": ["networking", "linux", "python"],
+          "resources": [
+            {"title": "TryHackMe — Pre-Security Path", "type": "Platform", "platform": "TryHackMe.com", "url": "https://tryhackme.com/path/outline/presecurity"},
+            {"title": "The Linux Command Line", "type": "Book", "platform": "TLCL.net", "url": "https://www.linuxcommand.org/tlcl.php"},
+            {"title": "CompTIA Network+ Study Guide", "type": "Book", "platform": "CompTIA.org", "url": "https://www.comptia.org/certifications/network"}
+          ],
+          "projects": ["Home lab with VirtualBox", "Python network scanner script"],
+          "milestone": "Understand networking and manage Linux systems"
+        },
+        {
+          "name": "Security Fundamentals",
+          "level": 2,
+          "duration_weeks": 8,
+          "skills": ["cryptography", "firewalls", "osint", "wireshark"],
+          "resources": [
+            {"title": "CompTIA Security+ Guide", "type": "Book", "platform": "CompTIA.org", "url": "https://www.comptia.org/certifications/security"},
+            {"title": "Wireshark User Guide", "type": "Docs", "platform": "Wireshark.org", "url": "https://www.wireshark.org/docs/wsug_html_chunked/"},
+            {"title": "TryHackMe — SOC Level 1", "type": "Platform", "platform": "TryHackMe.com", "url": "https://tryhackme.com/path/outline/soclevel1"}
+          ],
+          "projects": ["Wireshark packet capture analysis", "OSINT investigation challenge"],
+          "milestone": "Understand core security concepts and common tools"
+        },
+        {
+          "name": "Offensive Security",
+          "level": 3,
+          "duration_weeks": 10,
+          "skills": ["penetration testing", "burp suite", "vulnerability assessment", "ethical hacking", "ctf"],
+          "resources": [
+            {"title": "Hack The Box Academy", "type": "Platform", "platform": "HackTheBox.eu", "url": "https://academy.hackthebox.com"},
+            {"title": "Burp Suite Documentation", "type": "Docs", "platform": "PortSwigger.net", "url": "https://portswigger.net/burp/documentation"},
+            {"title": "OWASP Top Ten", "type": "Docs", "platform": "OWASP.org", "url": "https://owasp.org/www-project-top-ten/"}
+          ],
+          "projects": ["CTF challenges on HackTheBox / PicoCTF", "Web app pentest on DVWA"],
+          "milestone": "Perform basic penetration tests and find vulnerabilities"
+        },
+        {
+          "name": "Incident Response & SIEM",
+          "level": 4,
+          "duration_weeks": 6,
+          "skills": ["incident response", "siem"],
+          "resources": [
+            {"title": "NIST Incident Response Guide", "type": "Docs", "platform": "NIST.gov", "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf"},
+            {"title": "Splunk Free Training", "type": "Course", "platform": "Splunk.com", "url": "https://www.splunk.com/en_us/training/free-courses/overview.html"}
+          ],
+          "projects": ["Incident response simulation tabletop", "Log analysis with Splunk or ELK"],
+          "milestone": "Detect, analyze, and respond to security incidents"
+        }
+      ]
+    },
+    {
+      "id": "cv_engineer",
+      "title": "Computer Vision Engineer",
+      "emoji": "👁️",
+      "description": "Build systems that enable computers to interpret and understand visual data from images and video.",
+      "tags": ["Computer Vision", "Deep Learning", "Python", "OpenCV"],
+      "demand": "High",
+      "salary_range": "₹10–45 LPA",
+      "all_skills": ["python", "numpy", "opencv", "matplotlib", "linear algebra", "calculus", "statistics", "pytorch", "tensorflow", "cnn", "image preprocessing", "object detection", "yolo", "image segmentation", "transfer learning", "model deployment", "docker"],
+      "phases": [
+        {
+          "name": "Foundation",
+          "level": 1,
+          "duration_weeks": 8,
+          "skills": ["python", "numpy", "linear algebra", "calculus", "statistics"],
+          "resources": [
+            {"title": "Mathematics for Machine Learning", "type": "Book", "platform": "mml-book.github.io", "url": "https://mml-book.github.io/"},
+            {"title": "Python for Everybody", "type": "Course", "platform": "Coursera", "url": "https://www.coursera.org/specializations/python"},
+            {"title": "NumPy Quickstart", "type": "Docs", "platform": "NumPy.org", "url": "https://numpy.org/doc/stable/user/quickstart.html"}
+          ],
+          "projects": ["Matrix operations from scratch", "Image-as-numpy-array explorer"],
+          "milestone": "Solid math and Python base for CV"
+        },
+        {
+          "name": "OpenCV & Image Processing",
+          "level": 2,
+          "duration_weeks": 8,
+          "skills": ["opencv", "image preprocessing", "matplotlib"],
+          "resources": [
+            {"title": "OpenCV Python Tutorials", "type": "Docs", "platform": "OpenCV.org", "url": "https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html"},
+            {"title": "Image Processing in OpenCV", "type": "Docs", "platform": "OpenCV.org", "url": "https://docs.opencv.org/4.x/d2/d96/tutorial_py_table_of_contents_imgproc.html"},
+            {"title": "Programming Computer Vision with Python", "type": "Book", "platform": "O'Reilly", "url": "http://programmingcomputervision.com/"}
+          ],
+          "projects": ["Edge detection pipeline", "Face detection with Haar cascades"],
+          "milestone": "Process and transform images with OpenCV"
+        },
+        {
+          "name": "Deep Learning for Vision",
+          "level": 3,
+          "duration_weeks": 10,
+          "skills": ["pytorch", "tensorflow", "cnn", "transfer learning"],
+          "resources": [
+            {"title": "CS231n: CNNs for Visual Recognition", "type": "Course", "platform": "Stanford (cs231n.github.io)", "url": "https://cs231n.github.io"},
+            {"title": "Practical Deep Learning for Coders", "type": "Course", "platform": "Fast.ai", "url": "https://course.fast.ai"},
+            {"title": "PyTorch Tutorials", "type": "Docs", "platform": "PyTorch.org", "url": "https://pytorch.org/tutorials/"}
+          ],
+          "projects": ["Custom image classifier with ResNet transfer learning", "Digit recognition CNN from scratch"],
+          "milestone": "Build and train CNNs for classification tasks"
+        },
+        {
+          "name": "Advanced CV & Deployment",
+          "level": 4,
+          "duration_weeks": 8,
+          "skills": ["object detection", "yolo", "image segmentation", "model deployment", "docker"],
+          "resources": [
+            {"title": "Ultralytics YOLOv8 Docs", "type": "Docs", "platform": "Ultralytics.com", "url": "https://docs.ultralytics.com"},
+            {"title": "Segment Anything Model (SAM)", "type": "Docs", "platform": "GitHub (Meta)", "url": "https://github.com/facebookresearch/segment-anything"},
+            {"title": "FastAPI Documentation", "type": "Docs", "platform": "FastAPI.tiangolo.com", "url": "https://fastapi.tiangolo.com"}
+          ],
+          "projects": ["Real-time object detection with YOLOv8 + webcam", "Deployed CV inference REST API"],
+          "milestone": "Deploy real-time CV models to production"
+        }
+      ]
+    }
+  ]
+}
